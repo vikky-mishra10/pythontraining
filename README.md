@@ -35,4 +35,4 @@ All programs are written for learning and revision purposes and follow the topic
 ## 🚀 How to Use
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/pythontraining.git
+   git clone https://github.com/vikky-mishra10/pythontraining.git
