@@ -1,0 +1,70 @@
+#  WAP in python to take input from user . 
+#  If choice is 1 then find area of 2d figure like circle , square and rectanagle.
+#  If choice is 2 find area of 3d figure like cube , cuboid and sphere .
+
+# Taking input from user for main choice
+print("Choose an option:")
+print("1. Area of 2D Shapes")
+print("2. Surface Area of 3D Shapes")
+
+choice = int(input("Enter your choice (1 or 2): "))
+
+# 2D shapes
+if choice == 1:
+    print("\nChoose a 2D shape:")
+    print("1. Circle")
+    print("2. Square")
+    print("3. Rectangle")
+    
+    shape2d = int(input("Enter your choice: "))
+    
+    if shape2d == 1:
+        radius = float(input("Enter radius of circle: "))
+        area = 3.14 * radius * radius
+        print("Area of Circle =", area)
+        
+    elif shape2d == 2:
+        side = float(input("Enter side of square: "))
+        area = side * side
+        print("Area of Square =", area)
+        
+    elif shape2d == 3:
+        length = float(input("Enter length of rectangle: "))
+        breadth = float(input("Enter breadth of rectangle: "))
+        area = length * breadth
+        print("Area of Rectangle =", area)
+        
+    else:
+        print("Invalid 2D shape choice")
+
+# 3D shapes
+elif choice == 2:
+    print("\nChoose a 3D shape:")
+    print("1. Cube")
+    print("2. Cuboid")
+    print("3. Sphere")
+    
+    shape3d = int(input("Enter your choice: "))
+    
+    if shape3d == 1:
+        side = float(input("Enter side of cube: "))
+        area = 6 * side * side
+        print("Surface Area of Cube =", area)
+        
+    elif shape3d == 2:
+        length = float(input("Enter length of cuboid: "))
+        breadth = float(input("Enter breadth of cuboid: "))
+        height = float(input("Enter height of cuboid: "))
+        area = 2 * (length*breadth + breadth*height + length*height)
+        print("Surface Area of Cuboid =", area)
+        
+    elif shape3d == 3:
+        radius = float(input("Enter radius of sphere: "))
+        area = 4 * 3.14 * radius * radius
+        print("Surface Area of Sphere =", area)
+        
+    else:
+        print("Invalid 3D shape choice")
+
+else:
+    print("Invalid main choice")
