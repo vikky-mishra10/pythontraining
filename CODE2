@@ -1,0 +1,70 @@
+print("Choose an option:")
+print("1. Area of 2D Shapes")
+print("2. Surface Area of 3D Shapes")
+
+choice = int(input("Enter your choice (1 or 2): "))
+
+match choice:
+    
+    # -------- 2D SHAPES --------
+    case 1:
+        print("\nChoose a 2D shape:")
+        print("1. Circle")
+        print("2. Square")
+        print("3. Rectangle")
+        
+        shape2d = int(input("Enter your choice: "))
+        
+        match shape2d:
+            case 1:
+                radius = float(input("Enter radius of circle: "))
+                area = 3.14 * radius * radius
+                print("Area of Circle =", area)
+                
+            case 2:
+                side = float(input("Enter side of square: "))
+                area = side * side
+                print("Area of Square =", area)
+                
+            case 3:
+                length = float(input("Enter length of rectangle: "))
+                breadth = float(input("Enter breadth of rectangle: "))
+                area = length * breadth
+                print("Area of Rectangle =", area)
+                
+            case _:
+                print("Invalid 2D shape choice")
+
+    # -------- 3D SHAPES --------
+    case 2:
+        print("\nChoose a 3D shape:")
+        print("1. Cube")
+        print("2. Cuboid")
+        print("3. Sphere")
+        
+        shape3d = int(input("Enter your choice: "))
+        
+        match shape3d:
+            case 1:
+                side = float(input("Enter side of cube: "))
+                area = 6 * side * side
+                print("Surface Area of Cube =", area)
+                
+            case 2:
+                length = float(input("Enter length of cuboid: "))
+                breadth = float(input("Enter breadth of cuboid: "))
+                height = float(input("Enter height of cuboid: "))
+                area = 2 * (length*breadth + breadth*height + length*height)
+                print("Surface Area of Cuboid =", area)
+                
+            case 3:
+                radius = float(input("Enter radius of sphere: "))
+                area = 4 * 3.14 * radius * radius
+                print("Surface Area of Sphere =", area)
+                
+            case _:
+                print("Invalid 3D shape choice")
+
+    # Invalid choice 
+    case _:
+        print("Invalid main choice")
